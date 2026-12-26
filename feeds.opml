@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI First-Party Sources (Event-Driven)</title>
+  </head>
+  <body>
+    <outline text="DeepSeek" title="DeepSeek">
+      <outline type="rss" text="DeepSeek 官方新闻" title="DeepSeek 官方新闻" xmlUrl="bridge://deepseek-news.atom" htmlUrl="https://api-docs.deepseek.com/news/" interval="120"/>
+      <outline type="rss" text="DeepSeek 新权重（HuggingFace）" title="DeepSeek 新权重（HuggingFace）" xmlUrl="bridge://hf-deepseek.atom" htmlUrl="https://huggingface.co/deepseek-ai" interval="300"/>
+    </outline>
+    <outline text="OpenAI" title="OpenAI">
+      <outline type="rss" text="OpenAI News" title="OpenAI News" xmlUrl="https://openai.com/news/rss.xml" htmlUrl="https://openai.com/news/" interval="120"/>
+    </outline>
+    <outline text="Anthropic" title="Anthropic">
+      <outline type="rss" text="Anthropic 官方新闻" title="Anthropic 官方新闻" xmlUrl="bridge://anthropic-news.atom" htmlUrl="https://www.anthropic.com/news" interval="120"/>
+    </outline>
+    <outline text="Google" title="Google">
+      <outline type="rss" text="Google DeepMind Blog" title="Google DeepMind Blog" xmlUrl="https://deepmind.google/blog/rss.xml" htmlUrl="https://deepmind.google/blog/" interval="120"/>
+      <outline type="rss" text="Google AI Blog" title="Google AI Blog" xmlUrl="https://blog.google/technology/ai/rss/" htmlUrl="https://blog.google/technology/ai/" interval="120"/>
+    </outline>
+    <outline text="Zhipu GLM" title="Zhipu GLM">
+      <outline type="rss" text="智谱 GLM 更新日志" title="智谱 GLM 更新日志" xmlUrl="bridge://glm-releases.atom" htmlUrl="https://docs.z.ai/release-notes/new-released" interval="600"/>
+      <outline type="rss" text="智谱 GLM 新权重（HuggingFace）" title="智谱 GLM 新权重（HuggingFace）" xmlUrl="bridge://hf-glm.atom" htmlUrl="https://huggingface.co/zai-org" interval="300"/>
+    </outline>
+    <outline text="MiniMax" title="MiniMax">
+      <outline type="rss" text="MiniMax 官方新闻" title="MiniMax 官方新闻" xmlUrl="bridge://minimax-news.atom" htmlUrl="https://www.minimax.cn/news" interval="300"/>
+      <outline type="rss" text="MiniMax 新权重（HuggingFace）" title="MiniMax 新权重（HuggingFace）" xmlUrl="bridge://hf-minimax.atom" htmlUrl="https://huggingface.co/MiniMaxAI" interval="300"/>
+    </outline>
+  </body>
+</opml>

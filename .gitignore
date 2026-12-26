@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.DS_Store
+seen.json
+pending.json
+http_cache.json
+last_checked.json
+mailer.log
+bridge/
